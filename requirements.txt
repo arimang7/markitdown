@@ -1,0 +1,9 @@
+openai
+markitdown
+python-dotenv
+pydub
+ffmpeg
+python-docx
+python-pptx
+PyPDF2
+python-docx
